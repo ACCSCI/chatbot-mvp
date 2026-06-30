@@ -321,22 +321,6 @@ curl 'http://localhost:3583/agents/chatbot/<id>?view=history' | jq
 | **技术方案与工程意识 (15%)** | §4 5 种 provider 自动 fallback、§5 工具 schema + 错误处理、§6 :id 多轮、§7 工具调用三步、§10 限制对后续 |
 | **表达清晰度 (5%)** | 这份 README + 方案说明都按题面 12 项答 |
 
----
 
-## 12. 录屏 / 演示脚本建议
-
-题面要求录屏展示 AI 工具使用 + 核心流程。建议分段：
-
-1. **0:00–0:30** 念题面 + 拆需求（README §3 表格）
-2. **0:30–2:00** 跟 Claude Code 对话：调研 Flue、选 mock 路线、写代码
-3. **2:00–2:30** 演示 README §11.2 的两次判断失误被自己收回
-4. **2:30–4:00** 跑通：`pnpm install && pnpm dev`，点三个 example chip，演示三个工具调用
-5. **4:00–4:30** 演示多轮上下文（同一浏览器连续发）
-6. **4:30–5:00** 演示填 `ANTHROPIC_API_KEY` 切真模型（如果 Reviewer 提供 Key）
-7. **5:00–5:30** 跑 `pnpm e2e`，看 Playwright 截图自动生成
-
----
-
-## 13. License
 
 MIT
