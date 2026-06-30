@@ -1,0 +1,35 @@
+{
+  "name": "chatbot-mvp",
+  "version": "0.1.0",
+  "description": "Internal-employee AI chatbot MVP built on Flue. Three tools (get_current_time, add_todo, calculator), multi-turn context, no API key required by default (cloudflare/* provider).",
+  "type": "module",
+  "scripts": {
+    "dev": "flue dev --target node",
+    "build": "flue build --target node",
+    "start": "flue dev --target node",
+    "typecheck": "tsc --noEmit",
+    "e2e": "node --import tsx ./e2e/smoke.ts"
+  },
+  "keywords": [
+    "flue",
+    "chatbot",
+    "agent",
+    "ai",
+    "mvp"
+  ],
+  "license": "ISC",
+  "packageManager": "pnpm@10.26.2",
+  "dependencies": {
+    "@flue/runtime": "1.0.0-beta.9",
+    "@flue/sdk": "1.0.0-beta.9",
+    "hono": "^4.12.27",
+    "valibot": "^1.4.2"
+  },
+  "devDependencies": {
+    "@flue/cli": "1.0.0-beta.9",
+    "@types/node": "^26.0.1",
+    "playwright": "^1.61.1",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
